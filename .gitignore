@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# IDE / local tooling
+.idea/
+.workbuddy/
+
+# Common temporary / build artifacts
+__pycache__/
+*.pyc
+*.tmp
+*.bak
+*.log
